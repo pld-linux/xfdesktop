@@ -1,12 +1,12 @@
 Summary:	Desktop manager for the Xfce Desktop Environment
 Summary(pl.UTF-8):	Zarządca pulpitu dla środowiska Xfce
 Name:		xfdesktop
-Version:	4.20.1
+Version:	4.20.2
 Release:	1
 License:	GPL v2+
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/xfce/xfdesktop/4.20/%{name}-%{version}.tar.bz2
-# Source0-md5:	b845397fed5e555fa8dce4b189365dbc
+# Source0-md5:	8789870145b82f5ba4f35c8a6522db2e
 URL:		https://www.xfce.org/projects/xfdesktop
 BuildRequires:	Thunar-devel >= 4.20.0
 BuildRequires:	autoconf >= 2.60
@@ -76,7 +76,7 @@ rm -rf $RPM_BUILD_ROOT
 # just a copy of ur (.po files differ only by trailing junk)
 %{__rm} -r $RPM_BUILD_ROOT%{_localedir}/ur_PK
 # unsupported
-%{__rm} -r $RPM_BUILD_ROOT%{_localedir}/{hye,ie}
+%{__rm} -r $RPM_BUILD_ROOT%{_localedir}/{hye,ie,vec}
 
 %find_lang %{name}
 
